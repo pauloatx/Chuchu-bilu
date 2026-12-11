@@ -87,6 +87,3 @@ jobs:
           name: SunLoader-release
           path: app/build/outputs/apk/release/*.apk
           if-no-files-found: error
-```[cite: 26]
-
-Se aparecer algum erro após fazer o *commit* ou ao rodar o *workflow*, envie uma captura de ecrã para verificarmos o motivo.
